@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプルアラーム</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⏰ シンプルアラーム</h1>
+
+        <div class="input-section">
+            <input type="time" id="alarmTime" value="07:00">
+            <button id="setBtn">設定</button>
+        </div>
+
+        <div class="status-section">
+            <p id="status">アラームが設定されていません</p>
+        </div>
+
+        <div class="alarms-list">
+            <h2>設定済みアラーム</h2>
+            <ul id="alarmsList"></ul>
+        </div>
+
+        <div class="alarm-popup" id="alarmPopup">
+            <div class="alarm-content">
+                <h2>🔔 アラーム！</h2>
+                <p id="alarmTimeDisplay">07:00</p>
+                <button id="dismissBtn">止める</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="alarmSound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQIAAAAAAA==" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
